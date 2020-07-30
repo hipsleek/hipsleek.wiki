@@ -5,6 +5,9 @@ Universal quant.
     x::node<a> & b>=0 |- x::node<b>
 
 
+***
+
+
 Implicit quant - early instantiation
 
     \forall x,a,b . (x::node<a> & a=b |- x::node<b>)
@@ -12,11 +15,17 @@ Implicit quant - early instantiation
     x::node<a> |- x::node<b>
 
 
+***
+
+
 Explicit quant - late instantiation
 
     \forall x,a . (x::node<a> |- x::node<b> & a=b)`
     -----------------------------------------------------`
     x::node<a> |- [b] x::node<b>`
+
+
+***
 
 
 Existential - substitution
