@@ -1,6 +1,6 @@
 This page documents arguments settable on invocations to `hip` and `sleek`.
 
-* `-dre`
+# `-dre`
 `-dre` is the flag we normally use for debugging purposes.
 How does `dre` work?
 1. Methods in the HIP/SLEEK implementation often come wrapped in a debugger method which provides printers for selected method’s parameters and output.
