@@ -24,21 +24,21 @@ void main(){
 ....
 // state before the call to length: y::node<_,q> * q::ll<m>
 int i = length(y);
-// state after the call to length: y::node<_,q> * q::ll<m> &amp; res = m+1
+// state after the call to length: y::node<_,q> * q::ll<m> & res = m+1
 }
 ```
 In contrast, without the `@L` annotation, the above could look like:
 ```
 int length (struct node* x)
 /*@ requires x::ll<n>
-    ensures  x::ll<n> &amp; res=n; */
+    ensures  x::ll<n> & res=n; */
 {...}
 
 void main(){
 ....
 // state before the call to length: y::node<_,q> * q::ll<m>
 int i = length(y);
-// state after the call to length: y::ll<m+1> &amp; res = m+1
+// state after the call to length: y::ll<m+1> & res = m+1
 }
 ```
 Notice the difference in the final state - after the call to `length`. In the first case we retain more information about the abstract state before the method call than in the second case. That is because immutable heaps are not consumed from the state.
