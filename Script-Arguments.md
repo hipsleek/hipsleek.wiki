@@ -14,8 +14,8 @@ stated that this call was invoked at line `3914` in the `<http://solver.ml|solve
 5. To wrap it up:
 `(==<http://solver.ml#3914==|solver.ml#3914==>)`
 `heap_entail_one_context_struc#4@446@445@444@443`
-`heap_entail_one_context_struc#4 inp1 :conseq: exists (Impl)[Anon_25](exists q_272: x::node&lt;Anon_25,q_272&gt;@M&amp;q_272=q&amp; ..` 
-`heap_entail_one_context_struc#4 inp2 :  x::lsegn&lt;q,flted_118_265&gt;@M&amp;flted_118_265=1&amp;{FLOW,(20,21)=__norm#E}[] ...`
+`heap_entail_one_context_struc#4 inp1 :conseq: exists (Impl)[Anon_25](exists q_272: x::node<Anon_25,q_272>@M&q_272=q& ..` 
+`heap_entail_one_context_struc#4 inp2 :  x::lsegn<q,flted_118_265>@M&flted_118_265=1&{FLOW,(20,21)=__norm#E}[] ...`
 `heap_entail_one_context_struc#4 inp3 :is_folding:false`
 `heap_entail_one_context_struc#4 inp4 :has_post:true`
 `heap_entail_one_context_struc#4@446 EXIT: MaybeErr Context: ...`
