@@ -17,3 +17,5 @@ stated that this call was invoked at line `3914` in the `<http://solver.ml|solve
 `heap_entail_one_context_struc#4 inp4 :has_post:true`
 `heap_entail_one_context_struc#4@446 EXIT: MaybeErr Context: ...`
 input 1 and 2 are the consequent and antecedent, respectively, of this entailment, and EXIT is the resulting context after attempting to solve this entailment.
+
+You might notice multiple nested calls for the same entailment, that is because we are storing these entailments in data structures which require their deconstruction before actually applying an entailment rule.
